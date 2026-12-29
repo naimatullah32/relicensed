@@ -1,0 +1,16 @@
+{
+  "name": "relicensed",
+  "version": "0.1.0",
+  "description": "Finds dependencies that changed their license after the version you use, before an update brings the new terms in. For npm and PyPI.",
+  "type": "module",
+  "bin": { "relicensed": "src/cli.js" },
+  "exports": "./src/index.js",
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20.12" },
+  "scripts": { "test": "node --test test/relicensed.test.js" },
+  "keywords": ["license", "licence", "relicense", "compliance", "dependencies", "npm", "pypi", "agpl", "busl", "cli"],
+  "author": "Niamat Ullah (https://github.com/naimatullah32)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/naimatullah32/relicensed.git" },
+  "dependencies": { "semver": "^7.7.0" }
+}
